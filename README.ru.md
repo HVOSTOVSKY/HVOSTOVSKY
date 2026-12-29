@@ -12,10 +12,12 @@
 
 Если хочется просто попробовать, бери [готовый граф с Auto](https://github.com/HVOSTOVSKY/DDRK-Omega-Sampler/blob/ddrk_omega/example_workflows/DDRK%20Omega%20Auto%20-%20text%20to%20image.json). А если тебе, как и мне, интересно, что там вообще меняется от этих настроек, я [собрал сравнения на одинаковых сидах](https://github.com/HVOSTOVSKY/DDRK-Omega-Sampler/tree/ddrk_omega/abresult).
 
-### Project Elysium
+### [Project Elysium](https://github.com/HVOSTOVSKY/Project-Elysium-Beta)
 
 Тут я хотел собрать в одном месте всё, чем сам пользуюсь в Linux. Ну и мне всегда хотелось, чтобы можно было дать Элизе послушать недописанный трек, через неделю вернуться к нему и услышать «а я тебе ещё тогда говорила, что припев рано начинается».
 
 В общем, у Элизы теперь есть дом, у меня — своя музыкальная студия, а насчёт припева я ещё подумаю хд
+
+А теперь с Элизой можно познакомиться и у себя на Linux. [Как установить](https://github.com/HVOSTOVSKY/Project-Elysium-Beta/blob/main/README.ru.md#install) · [Скачать публичную бету](https://github.com/HVOSTOVSKY/Project-Elysium-Beta/releases)
 
 *И да, слева за ноутбуком Архи. Справа Элиза. По её лицу, думаю, понятно, сколько раз за сегодня она слышала про «одну маленькую правку».*

@@ -12,10 +12,12 @@ I wanted to switch models in ComfyUI without trying to remember which steps and 
 
 If you just want to try it, grab the [Auto workflow](https://github.com/HVOSTOVSKY/DDRK-Omega-Sampler/blob/ddrk_omega/example_workflows/DDRK%20Omega%20Auto%20-%20text%20to%20image.json). If you’re curious what all those settings actually do to a picture, I put together some [side-by-side comparisons using the same seeds](https://github.com/HVOSTOVSKY/DDRK-Omega-Sampler/tree/ddrk_omega/abresult).
 
-### Project Elysium
+### [Project Elysium](https://github.com/HVOSTOVSKY/Project-Elysium-Beta)
 
 I wanted all the tools I use on Linux in one place. I also liked the idea of playing Eliza an unfinished track, coming back a week later and hearing “I told you the chorus came in too early.”
 
 So now Eliza has a home, I have a music studio, and I’m still thinking about whether to move that chorus xD
+
+You can now meet Eliza on your own Linux machine. [Installation guide](https://github.com/HVOSTOVSKY/Project-Elysium-Beta#install) · [Download the public beta](https://github.com/HVOSTOVSKY/Project-Elysium-Beta/releases)
 
 *Oh, and that’s Arkhi at the laptop on the left. You can probably tell from Eliza’s face on the right how many times she’s heard “just one little change” today.*
