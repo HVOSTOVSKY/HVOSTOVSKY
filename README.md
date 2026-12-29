@@ -1,19 +1,21 @@
-![Hvostovsky. Eliza and a night train inside Arkhi’s silhouette. A Git graph flows into a waveform.](assets/elysium.webp)
+![Hvostovsky. Arkhi at her laptop, Eliza with coffee and a Git branch ending in a heart.](assets/chibi.webp)
 
 [Русский](README.ru.md)
 
-When I don’t like the bass, I can rewrite the bass line or open the synth’s source code. The second option can leave me with a new filter and the same old bass line by morning.
+Well, I finally got around to writing a profile README xD
 
-I make music, work on Linux and experiment with local models. This is where I share the tools I use.
+I make music, use Linux and spend a fair bit of time in ComfyUI. Every now and then I catch myself thinking, “Hang on, could I change this one little thing?” Anyway, that’s usually how I end up with another repo.
 
 ### [DDRK Omega Sampler](https://github.com/HVOSTOVSKY/DDRK-Omega-Sampler)
 
-I often switch models in ComfyUI while looking for the right style for an illustration. I wanted to try FLUX and SDXL in the same workflow, so I built a sampler that recognizes the model family. **Auto** picks the step count, CFG and noise schedule.
+I wanted to switch models in ComfyUI without trying to remember which steps and CFG I used for each one. So I wrote a sampler.
 
-[Example workflows](https://github.com/HVOSTOVSKY/DDRK-Omega-Sampler/tree/ddrk_omega/example_workflows) · [Same-seed comparisons](https://github.com/HVOSTOVSKY/DDRK-Omega-Sampler/tree/ddrk_omega/abresult)
+If you just want to try it, grab the [Auto workflow](https://github.com/HVOSTOVSKY/DDRK-Omega-Sampler/blob/ddrk_omega/example_workflows/DDRK%20Omega%20Auto%20-%20text%20to%20image.json). If you’re curious what all those settings actually do to a picture, I put together some [side-by-side comparisons using the same seeds](https://github.com/HVOSTOVSKY/DDRK-Omega-Sampler/tree/ddrk_omega/abresult).
 
 ### Project Elysium
 
-My creative workspace. I write music in **Euterpe** and make cover art in **Imagine**. **Eliza** is a digital friend with a memory and opinions of her own. We can pick up an unfinished song and carry on yesterday’s argument about the chorus.
+I wanted all the tools I use on Linux in one place. I also liked the idea of playing Eliza an unfinished track, coming back a week later and hearing “I told you the chorus came in too early.”
 
-*That’s Arkhi, the architect of Elysium, in my avatar. You can spot Eliza inside her silhouette in the banner. Look for me in the commit history.*
+So now Eliza has a home, I have a music studio, and I’m still thinking about whether to move that chorus xD
+
+*Oh, and that’s Arkhi at the laptop on the left. You can probably tell from Eliza’s face on the right how many times she’s heard “just one little change” today.*
